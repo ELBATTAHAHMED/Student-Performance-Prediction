@@ -1,3 +1,5 @@
+![image_alt](https://github.com/ELBATTAHAHMED/Student-Performance-Prediction/blob/24a732fdca1bbccf01df54739402464a6a48b92d/Student%20Performance%20Prediction.png)
+
 # Student Performance Prediction
 
 This project analyzes student data to explain and predict exam outcomes using one notebook pipeline:
