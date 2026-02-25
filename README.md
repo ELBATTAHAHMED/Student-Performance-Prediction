@@ -1,4 +1,4 @@
-![image_alt](https://github.com/ELBATTAHAHMED/Student-Performance-Prediction/blob/24a732fdca1bbccf01df54739402464a6a48b92d/Student%20Performance%20Prediction.png)
+![image_alt](https://github.com/ELBATTAHAHMED/Student-Performance-Prediction/blob/a091053060ff8778ec3c2e002368403f6bdded15/Student%20Performance%20Prediction%20img.png)
 
 # Student Performance Prediction
 
